@@ -17,6 +17,6 @@ Topic: **Fashion**
   * Detail
   * [image text](image URL)
 
-## Part B: possible future technology
-* Idea
-  * Detail
+## Part B: Future technology for fashion 
+* DIA 
+  * 
