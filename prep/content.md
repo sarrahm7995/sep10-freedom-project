@@ -19,4 +19,9 @@ Topic: **Fashion**
 
 ## Part B: Future technology for fashion 
 * DIA 
-  * 
+  * Picks your outfit
+  * Analyzes your closet
+  * color analysis
+  * Takes your measurement
+  * Hologram of what you like before and after
+  * Online shopping and recommendations for you 
